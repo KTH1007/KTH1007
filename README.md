@@ -38,10 +38,6 @@ Here are some ideas to get you started:
 <div align=center>
   <img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=rlaxogjs5656&https://solved.ac/rlaxogjs5656"/>
   <img src="(http://mazassumnida.wtf/api/v2/generate_badge?boj=rlaxogjs5656&https://solved.ac/rlaxogjs5656/">  &nbsp;
-  <img src="http://mazandi.herokuapp.com/api?handle=rlaxogjs5656&theme=warm"/>
-  <br><br>
-  <img src="https://github-readme-stats.vercel.app/api?username=KTH1007&show_icons=true">  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KTH1007&layout=compact">
 </div>
 
 ## 🏆 Achievements
